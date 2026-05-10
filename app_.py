@@ -1,5 +1,5 @@
 """
-CV Robo - Main Application
+ AI Career Copilot  - Main Application
 """
 import time
 from PIL import Image
@@ -39,7 +39,7 @@ import datetime
 
 # Set page config at the very beginning
 st.set_page_config(
-    page_title="CV Robo",
+    page_title=" AI Career Copilot ",
     page_icon="🚀",
     layout="wide"
 )
@@ -489,10 +489,8 @@ class ResumeApp:
             # Footer text
             st.markdown("""
             <p style='text-align: center;'>
-                Powered by <b>Streamlit</b> and <b>Google Gemini AI</b> | Developed by 
-                <a href="http://linkedin.com/in/sankalp-singh-48670b21a" target="_blank" style='text-decoration: none; color: #FFFFFF'>
-                    <b>Sankalp Satendra Singh</b>
-                </a>
+                Powered by <b>Streamlit</b> and <b>Google Gemini AI</b>
+            
             </p>
             <p style='text-align: center; font-size: 12px; color: #888888;'>
                 "Every star counts! If you find this project helpful, please consider starring the repo to help it reach more people."
@@ -1157,7 +1155,7 @@ class ResumeApp:
         # Hero Section
         st.markdown("""
             <div class="hero-section">
-                <h1 class="hero-title">About CV Robo</h1>
+                <h1 class="hero-title">About  AI Career Copilot </h1>
                 <p class="hero-subtitle">A powerful AI-driven platform for optimizing your resume</p>
             </div>
         """, unsafe_allow_html=True)
@@ -1169,7 +1167,6 @@ class ResumeApp:
                      alt="SS Infotech"
                      class="profile-image"
                      onerror="this.onerror=null; this.src='https://www.ssinfotech.co/logo.png';">
-                <h2 class="profile-name">Sankalp Satendra Singh/<h2>
                 <p class="profile-title">Full Stack Developer & AI/ML Enthusiast</p>
                 <div class="social-links">
                     <a href="https://github.com/sankalpG007" class="social-link" target="_blank">
@@ -1182,9 +1179,7 @@ class ResumeApp:
                         <i class="fas fa-envelope"></i>
                     </a>
                 </div>
-                <p class="bio-text">
-                    Hello! I'm Sankalp Satendra Singh, an MCA student specializing in AI/ML with a passion for data science, web development, and solving real-world problems through technology. I’ve worked on multiple frontend and Python projects, and I'm constantly exploring new tools in data analytics and AI to stay ahead in the tech world. When I’m not coding, you’ll find me at the gym, traveling, watching movies, or following sports.
-                </p>
+            
             </div>
         """, unsafe_allow_html=True)
 
@@ -1197,7 +1192,7 @@ class ResumeApp:
                 <i class="fas fa-lightbulb vision-icon"></i>
                 <h2 class="vision-title">Our Vision</h2>
                 <p class="vision-text">
-                    "CV Robo represents my vision of democratizing career advancement through technology.
+                    " AI Career Copilot  represents my vision of democratizing career advancement through technology.
                     By combining cutting-edge AI with intuitive design, this platform empowers job seekers at
                     every career stage to showcase their true potential and stand out in today's competitive job market."
                 </p>
@@ -2804,7 +2799,7 @@ class ResumeApp:
         
         # Hero Section
         hero_section(
-            "CV Robo",
+            " AI Career Copilot ",
             "Transform your career with AI-powered resume analysis and building. Get personalized insights and create professional resumes that stand out."
         )
         
@@ -2912,7 +2907,7 @@ class ResumeApp:
         # Admin login/logout in sidebar
         with st.sidebar:
             st_lottie(self.load_lottie_url("https://assets5.lottiefiles.com/packages/lf20_xyadoh9h.json"), height=200, key="sidebar_animation")
-            st.title("CV Robo")
+            st.title(" AI Career Copilot ")
             st.markdown("---")
             
             # Navigation buttons

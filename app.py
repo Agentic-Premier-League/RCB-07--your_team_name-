@@ -1,5 +1,5 @@
 ﻿"""
-CV Robo - Main Application with Mandatory User Login
+ AI Career Copilot  - Main Application with Mandatory User Login
 """
 import time
 from PIL import Image
@@ -42,7 +42,7 @@ import sys
 
 # Set page config at the very beginning
 st.set_page_config(
-    page_title="CV Robo",
+    page_title=" AI Career Copilot ",
     page_icon="🚀",
     layout="wide"
 )
@@ -510,15 +510,7 @@ class ResumeApp:
                 margin: 5px 0;
             }
         </style>
-        <div class="footer">
-            <p>
-                Powered by <b>Streamlit</b> & <b>Google Gemini AI</b> | Developed by 
-                <a href="http://linkedin.com/in/sankalp-singh-48670b21a" target="_blank">
-                    Sankalp Satendra Singh
-                </a>
-            </p>
-            <p>© 2025 Sankalp Satendra Singh | "Every project is a step closer to your dream — keep building!"</p>
-        </div>
+        
     """, unsafe_allow_html=True)
 
     def load_image(self, image_name):
@@ -571,7 +563,6 @@ class ResumeApp:
         """Render the dashboard page"""
         self.dashboard_manager.render_dashboard()
 
-        st.toast("Check out these repositories: [Awesome-CV-Robo](https://github.com/sankalpG007/CV-Robo)", icon="ℹ️")
 
     def render_empty_state(self, icon, message):
         """Render an empty state with icon and message"""
@@ -620,7 +611,7 @@ class ResumeApp:
         return False
 
     def render_builder(self):
-        st.title("About CV Robo")
+        st.title("About  AI Career Copilot ")
         st.write("Create your professional resume")
 
         # Template selection
@@ -1010,7 +1001,6 @@ class ResumeApp:
                 print(f"Full traceback: {traceback.format_exc()}")
                 st.error(f"❌ Error preparing resume data: {str(e)}")
 
-        st.toast("Check out these repositories: [Iriswise](https://github.com/sankalpG007/Iriswise)", icon="ℹ️")
 
     def render_about(self):
         """Render the about page"""
@@ -1163,7 +1153,7 @@ class ResumeApp:
         # Hero Section
         st.markdown("""
             <div class="hero-section">
-                <h1 class="hero-title">About CV Robo</h1>
+                <h1 class="hero-title">About  AI Career Copilot </h1>
                 <p class="hero-subtitle">A powerful AI-driven platform for optimizing your resume</p>
             </div>
         """, unsafe_allow_html=True)
@@ -1175,7 +1165,7 @@ class ResumeApp:
                      alt="Sankalp Singh"
                      class="profile-image"
                      onerror="this.onerror=null; this.src='https://www.ssinfotech.co/logo.png';">
-                <h2 class="profile-name">Sankalp Singh<h2>
+              
                 <p class="profile-title">AI/ML Developer</p>
                 <div class="social-links">
                     <a href="https://github.com/sankalpG007" class="social-link" target="_blank">
@@ -1188,9 +1178,7 @@ class ResumeApp:
                         <i class="fas fa-envelope"></i>
                     </a>
                 </div>
-                <p class="bio-text">
-                    Hello! I'm Sankalp  Singh, an MCA student specializing in AI/ML with a passion for data science, web development, and solving real-world problems through technology. I’ve worked on multiple frontend and Python projects, and I'm constantly exploring new tools in data analytics and AI to stay ahead in the tech world. When I’m not coding, you’ll find me at the gym, traveling, watching movies, or following sports.
-                </p>
+                
             </div>
         """, unsafe_allow_html=True)
 
@@ -1200,7 +1188,7 @@ class ResumeApp:
                 <i class="fas fa-lightbulb vision-icon"></i>
                 <h2 class="vision-title">Our Vision</h2>
                 <p class="vision-text">
-                    "CV Robo represents my vision of democratizing career advancement through technology.
+                    " AI Career Copilot  represents my vision of democratizing career advancement through technology.
                     By combining cutting-edge AI with intuitive design, this platform empowers job seekers at
                     every career stage to showcase their true potential and stand out in today's competitive job market."
                 </p>
@@ -1240,7 +1228,6 @@ class ResumeApp:
             </div>
         """, unsafe_allow_html=True)
 
-        st.toast("Check out these repositories: [Iriswise](https://github.com/sankalpG007/Iriswise)", icon="ℹ️")
 
     def render_analyzer(self):
         """Render the resume analyzer page"""
@@ -2766,7 +2753,6 @@ class ResumeApp:
                                 import traceback as tb
                                 st.code(tb.format_exc())
 
-                st.toast("Check out these repositories: [Awesome-CV-Robo](https://github.com/sankalpG007/CV-Robo)", icon="ℹ️")
 
 
     def render_home(self):
@@ -2774,7 +2760,7 @@ class ResumeApp:
         
         # Hero Section
         hero_section(
-            "CV Robo",
+            " AI Career Copilot ",
             "Transform your career with AI-powered resume analysis and building. Get personalized insights and create professional resumes that stand out."
         )
         
@@ -2801,7 +2787,6 @@ class ResumeApp:
         
         st.markdown('</div>', unsafe_allow_html=True)
         
-        st.toast("Check out these : [SS-INFOTECH (AI/ML)](https://www.ssinfotech.co/)", icon="ℹ️")
 
         # Call-to-Action with Streamlit navigation
         col1, col2, col3 = st.columns([1, 1, 1])
@@ -2818,7 +2803,6 @@ class ResumeApp:
         """Render the job search page"""
         render_job_search()
 
-        st.toast("Check out these repositories: [Real Time Project Development](https://github.com/sankalpG007/Real-Time-Project-Development)", icon="ℹ️")
 
 
     def render_feedback_page(self):
@@ -2843,7 +2827,6 @@ class ResumeApp:
         with stats_tab:
             feedback_manager.render_feedback_stats()
 
-        st.toast("Check out these repositories: [Real Time Project Development ](https://www.ssinfotech.co/real-time-project.html)", icon="ℹ️")
 
     def show_repo_notification(self):
         message = """
@@ -2880,7 +2863,7 @@ class ResumeApp:
         # Sidebar with navigation
         with st.sidebar:
             st_lottie(self.load_lottie_url("https://assets5.lottiefiles.com/packages/lf20_xyadoh9h.json"), height=200, key="sidebar_animation")
-            st.title("CV Robo")
+            st.title(" AI Career Copilot ")
             st.markdown("---")
             
             # Navigation buttons
@@ -2948,7 +2931,7 @@ class ResumeApp:
         """Renders the login and registration UI for a normal user."""
         st.markdown(
             f'<div class="login-container">', unsafe_allow_html=True)
-        st.title("CV Robo Login")
+        st.title(" AI Career Copilot  Login")
         st.subheader("Your AI-Powered Career Partner")
 
         # Login and Register tabs

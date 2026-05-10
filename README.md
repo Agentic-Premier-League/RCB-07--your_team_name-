@@ -6,10 +6,10 @@ HEAD
 
 <div align="center">
 
-#  **🏝️ CV Robo 🏝️**  
+#  **🏝️  AI Career Copilot  🏝️**  
 <!--<img src="https://github.com/user-attachments/assets/8a37c282-efa0-45af-8f37-8e564a62ecd2" width="35">-->
 **Your Intelligent Career Partner**  
-<img src="https://github.com/user-attachments/assets/76906dbc-343d-4267-ace5-048d428fff42" width="20px"> CV Robo is your all-in-one tool to analyze, optimize, and craft resumes that stand out, helping you land your dream job.  
+<img src="https://github.com/user-attachments/assets/76906dbc-343d-4267-ace5-048d428fff42" width="20px">  AI Career Copilot  is your all-in-one tool to analyze, optimize, and craft resumes that stand out, helping you land your dream job.  
 </div>
 
 
@@ -89,7 +89,7 @@ HEAD
    - ✍️ Content Enhancement Tips  
    - 🌟 Industry-Specific Insights  
 
-**🎉 Why Use CV Robo?**  
+**🎉 Why Use  AI Career Copilot ?**  
 Get real-time feedback, boost your resume's impact, and maximize your chances of getting shortlisted—all with a sleek and intuitive interface.  
 
 ## <img src="https://github.com/user-attachments/assets/e5ac1371-6ac4-48b6-b95c-5ef9afaf1353" width="30"> **Live Demo**  
@@ -160,11 +160,11 @@ Get real-time feedback, boost your resume's impact, and maximize your chances of
    - Export your resume in **PDF** format, ready for submission.  This project has evolved with significant enhancements to its resume analysis capabilities:
 
 
-Follow these steps to run CV Robo:  
+Follow these steps to run  AI Career Copilot :  
 
 #### **Setup Instructions** 🛠️
 
-Follow the steps below to set up and run the **CV Robo** on your local machine.
+Follow the steps below to set up and run the ** AI Career Copilot ** on your local machine.
 
 1. **Clone the repository:**
 
@@ -357,7 +357,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## Known Bug 🚨 Autofill Glitch in Resume Builder!  
 
 ### What's Happening? 🤔  
-If you're using the **Browser's (e.g., Chrome, Edge, etc.) Autofill** feature to quickly fill out your **Name**, **Email**, and **Phone** details in our **CV Robo**, you might encounter this error in generating Resume:  
+If you're using the **Browser's (e.g., Chrome, Edge, etc.) Autofill** feature to quickly fill out your **Name**, **Email**, and **Phone** details in our ** AI Career Copilot **, you might encounter this error in generating Resume:  
 **"⚠️ Please enter your email address."**  
 
 Even though the email field appears to be filled, this is a small bug in the **Resume Builder Feature** where our system doesn't always recognize inputs from autofill.
@@ -376,7 +376,7 @@ This is a **known issue with the resume builder feature**, where the autofill be
 We're actively working on a permanent fix to ensure your experience is seamless. Thank you for your understanding and support! 🙏  
 
 
-## 🎯 **Why Choose CV Robo?**  
+## 🎯 **Why Choose  AI Career Copilot ?**  
 
 ✨ **Tailored for You**  
 Your resume is optimized for the job you're aiming for, using role-specific insights.  
@@ -398,7 +398,7 @@ Join the mission! Here's how:
 2. Create a new branch for your feature: `git checkout -b feature-name`.  
 3. Push changes and submit a Pull Request.  
 
-##  <img src="https://github.com/user-attachments/assets/5b3cb883-6652-4525-a352-b4b9a3501e07" width = 35px height = 35px> **Why Users Love CV Robo**  
+##  <img src="https://github.com/user-attachments/assets/5b3cb883-6652-4525-a352-b4b9a3501e07" width = 35px height = 35px> **Why Users Love  AI Career Copilot **  
 
 - **Saves Time:** Create a stunning resume in minutes.  
 - **Increases Job Opportunities:** Tailor your resume to any role.  
@@ -579,7 +579,7 @@ Join the mission! Here's how:
 
 ## 🌟 **GitHub Repo**  
 
-Explore the code, contribute, or drop a <img src="https://github.com/user-attachments/assets/35f6838c-52f5-4e48-8a98-c5203f8c57e3" style="width:20px; color: #FFD700" alt="Star GIF"> : [CV Robo Repository](https://github.com/sankalpG007)  
+Explore the code, contribute, or drop a <img src="https://github.com/user-attachments/assets/35f6838c-52f5-4e48-8a98-c5203f8c57e3" style="width:20px; color: #FFD700" alt="Star GIF"> : [ AI Career Copilot  Repository](https://github.com/sankalpG007)  
 
 ## 🛡️ Maintainer  
 
